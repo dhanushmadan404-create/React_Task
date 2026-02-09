@@ -1,0 +1,15 @@
+.Access {
+  display: flex;
+  width: 134%;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+.access-text {
+  max-width: 500px;
+}
+

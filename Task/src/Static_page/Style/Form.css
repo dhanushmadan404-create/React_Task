@@ -1,0 +1,29 @@
+.Form {
+  width: 100%;
+  max-width: 400px;      /* ✅ nice form width */
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Inputs */
+.Form input {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+/* Button */
+.Form button {
+  padding: 10px;
+  background-color: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.Form button:hover {
+  opacity: 0.85;
+}
