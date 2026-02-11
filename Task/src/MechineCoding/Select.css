@@ -1,0 +1,21 @@
+.Hero{
+    width: 300px;
+    height: 300px;
+    border: 10px solid black;
+    margin-right: auto;
+    margin-left: auto;
+    margin-top: 10%;
+}
+.Hero div{
+    display: flex;
+    flex-direction: column;
+    border: 3px solid black;
+}
+.Hero div b{
+   color: black;
+    border: 3px solid black;
+}
+
+.Hero div b:hover{
+ cursor: pointer;   
+}
